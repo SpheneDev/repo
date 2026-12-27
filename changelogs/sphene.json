@@ -1,19 +1,86 @@
 {
     "changelogs": [
         {
-            "version": "1.1.17.0",
-            "date": "2026-07-13",
-            "title": "Community Overhaul",
+            "version": "2.0.0.0",
+            "date": "2026-12-23",
+            "title": "Community and Supporter Perks",
             "description": "Community pages, cross-syncshell feed, hub redesign and various fixes. This update focuses on a better community experience and improved stability.",
             "isPrerelease": false,
             "changes": [
                 {
+                    "description": "New",
+                    "sub": [
+                        {
+                            "subcategory": "Community Hub",
+                            "items": [
+                                "You can now pick your own handle when you first set up your account. Friends will use this handle to add you. You can also tweak your display name for others to see, though they can still give you a nickname in their contact list. Unique identifiers aren’t used for identification anymore.",
+                                "Everything is now neatly organized in the Community Hub. Your profile, friends list, Syncshells, and more all live together in one handy, newly designed window.",
+                                "You can tweak your images before they hit the game. Uploading an avatar, banner, or just a photo for your gallery? The new file browser lets you adjust things a bit before you use them."
+                            ]
+                        },
+                        {
+                            "subcategory": "Community Hub: Profiles",
+                            "items": [
+                                "You can now spruce up your profile with a fresh new look. Add a gallery, write Chronicles (blog posts), and show off a little more of who you are."
+                            ]
+                        },
+                        {
+                            "subcategory": "Community Hub: Area Syncshells",
+                            "items": [
+                                "Syncshells for areas are getting a little more love now too. Owners can give their venues or clubs a personal touch and then show them off right in the Community Hub."
+                            ]
+                        },
+                        {
+                            "subcategory": "Supporter Perks",
+                            "items": [
+                                "Customize your nameplate with your own text and symbols if you're a supporter. Add animations and place an icon next to your name for extra flair.",
+                                "Customize your presence in the friends list and control panel with a snazzy user row. You can change its color and even swap in a custom image or animated graphic to make it your own.",
+                                "These two features will keep growing over time, with more options and tweaks added as we go."
+                            ]
+                        },
+                        {
+                            "subcategory": "Private Chat",
+                            "items": [
+                                "Chat’s getting a whole lot more social with end-to-end encrypted messaging. You can now shoot a quick note to friends whether they’re online or not, and they’ll see it the next time they hop in.",
+                                "The chat supports emojis. You can also spice up your messages with GIFs and stickers thanks to Klipy."
+                            ]
+                        },
+                        {
+                            "subcategory": "Bug Reports",
+                            "items": [
+                                "Found a bug with Sphene? Now you can report it straight from the hub. Just click the bug icon in the lower-left corner. Feel free to add one or two quick comments about what happened. Best part? The report automatically includes the last 60 minutes of logs for easy troubleshooting.",
+                                "If the game crashes because of an error in Sphene, Sphene will now peek at the Dalamud crash log to see if it was the culprit. If it finds something, it’ll ask if you want to send that crash log along. You can also add an optional note about what happened if you’d like.",
+                                "Log data with personal details get a quick privacy pass before it heads out for troubleshooting. Any sensitive info gets swapped out automatically so only the important stuff for fixing errors makes it through."
+                            ]
+                        }
+                    ]
+                },
+                {
                     "description": "Changed",
                     "sub": [
                         {
+                            "subcategory": "Control Panel",
+                            "items": [
+                                "The Control Panel just got a fresh new look and some reorganizing to make room for the updated profile rows.",
+                                "Collapsing the panel still keeps your avatar and status visible. We’ve got plans to make this feature even better with more functionality down the road."
+                            ]
+                        },
+                        {
                             "subcategory": "ShrinkU",
                             "items": [
-                                "ShrinkU Button in Penumbra now is smaller and behind a collapse"
+                                "Penumbra's ShrinkU button is now smaller and collapsed by default."
+                            ]
+                        },
+                        {
+                            "subcategory": "Sync",
+                            "items": [
+                                "Joining a City Syncshell now automatically connects you to all the others in the network. No extra steps needed. just step in and you're all set."
+                            ]
+                        },
+                        {
+                            "subcategory": "Area Syncshell: Housing",
+                            "items": [
+                                "The Housing menu now lives right where you'd expect it in the Hub’s navigation, so digging into your estates feels more natural. Editing floors and rooms that Syncshells activate has also gotten a little smoother too."
                             ]
                         }
                     ]
@@ -22,47 +89,93 @@
                     "description": "Fixed",
                     "sub": [
                         {
+                            "subcategory": "General",
+                            "items": [
+                                "Fixed the Sphene icon disappearing when pressing Escape."
+                            ]
+                        },
+                        {
                             "subcategory": "Sync",
                             "items": [
-                                "City Syncshells that have been locked now work again",
-                                "Fixed a bug where others where not shown visible after Teleportation."
+                                "Fixed City Syncshells so they get locked anymore.",
+                                "Other players are now visible again after teleporting."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "description": "Improved",
+                    "sub": [
+                        {
+                            "subcategory": "Initial Setup",
+                            "items": [
+                                "Setting up Sphene is now much mor intuitive. The onboarding process has been polished to make both the visual flow and startup snappier. Now, if you’re missing any essential plugins like Penumbra or Glamourer during setup, they’ll be detected automatically. A quick single click adds the plugin’s repository and installs it right away."
+                            ]
+                        },
+                        {
+                            "subcategory": "Update",
+                            "items": [
+                                "Updating is now even easier. When Sphene receives an update, an “Update Now” button will appear in the panel and in the Hub; clicking it will automatically update Sphene via Dalamud."
+                            ]
+                        },
+                        {
+                            "subcategory": "BypassEmote",
+                            "items": [
+                                "Make sure to set BypassEmote to “Direct Play” when you first launch it instead of “Emoteswap.” The “Direct Play” setting plays nicer with Sphene and keeps everything running smoother and faster :3"
+                            ]
+                        },
+                        {
+                            "subcategory": "Emotes, Mounts & Minions",
+                            "items": [
+                                "We tightened up the checks for Emotes, Mounts & Minions so they’ll match up more reliably. While we were at it we also fixed the Minion sounds so they play like they used to."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "description": "Removed",
+                    "sub": [
+                        {
+                            "subcategory": "ShrinkU",
+                            "items": [
+                                "We cleaned house a bit by removing some settings that weren’t pulling their weight anymore. Nothing critical was lost, just a little spring-cleaning to keep things tidy behind the scenes."
                             ]
                         }
                     ]
                 }
             ],
             "structure_version": 3,
-            "banner": "repo/images/sphene-banner.png",
+            "banner": "repo/images/1.1.16.0.jpg",
+            "author": "Sphene Team",
             "highlights": [
+                {
+                    "icon": "wand-magic-sparkles",
+                    "title": "Community Hub",
+                    "text": "News, Community and Friends pages with a modern social look."
+                },
                 {
                     "icon": "users",
                     "title": "Community Pages",
                     "text": "News, events, galleries and staff tools for every syncshell."
                 },
                 {
+                    "icon": "crown",
+                    "title": "Supporter Features",
+                    "text": "Supporters unlock additional awesome features :3"
+                },
+                {
                     "icon": "comment",
                     "title": "Direct Messages",
                     "text": "Chat with friends right from the hub - plus server-side blocking."
-                },
-                {
-                    "icon": "shield",
-                    "title": "Better Stability",
-                    "text": "Cross-stack sync fixes and performance improvements."
-                },
-                {
-                    "icon": "wand-magic-sparkles",
-                    "title": "Hub Redesign",
-                    "text": "News, Community and Friends pages with a modern social look."
                 }
             ],
-            "author": "Sphene Team",
-            "pinned": false,
             "links": [
                 {
                     "label": "Sphene Discord",
                     "url": "https://discord.gg/sphene"
                 }
-            ]
+            ],
+            "pinned": false
         },
         {
             "version": "1.1.16.0",
@@ -120,7 +233,6 @@
             ],
             "structure_version": 3,
             "author": "Sphene Team",
-            "banner": "images/1.1.16.0.jpg",
             "highlights": [
                 {
                     "icon": "users",
@@ -142,8 +254,7 @@
                     "title": "Hub Redesign",
                     "text": "News, Community and Friends pages with a modern social look."
                 }
-            ],
-            "links": []
+            ]
         },
         {
             "version": "1.1.15.6",
@@ -165,10 +276,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.4",
@@ -197,10 +305,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.1",
@@ -222,10 +327,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.0",
@@ -302,10 +404,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.5",
@@ -356,10 +455,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.4",
@@ -381,10 +477,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.3",
@@ -406,10 +499,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.2",
@@ -437,10 +527,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.1",
@@ -462,10 +549,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.0",
@@ -520,10 +604,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.131",
@@ -556,10 +637,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.122",
@@ -608,10 +686,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.1",
@@ -655,10 +730,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.0",
@@ -743,10 +815,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.275",
@@ -805,13 +874,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.221",
+            "date": "",
             "title": "[26-03-22] ",
             "description": "",
             "isPrerelease": true,
@@ -832,13 +899,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.201",
+            "date": "",
             "title": "[26-03-22] ",
             "description": "",
             "isPrerelease": true,
@@ -861,13 +926,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.177",
+            "date": "",
             "title": "[26-03-20] ",
             "description": "",
             "isPrerelease": true,
@@ -896,13 +959,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.138",
+            "date": "",
             "title": "[26-03-19] ",
             "description": "",
             "isPrerelease": true,
@@ -926,13 +987,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.119",
+            "date": "",
             "title": "[26-03-18] ",
             "description": "",
             "isPrerelease": true,
@@ -951,13 +1010,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.71",
+            "date": "",
             "title": "[26-03-17] ",
             "description": "BypassEmote IPC Update",
             "isPrerelease": true,
@@ -976,13 +1033,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.45",
+            "date": "",
             "title": "[26-03-16] ",
             "description": "",
             "isPrerelease": true,
@@ -995,13 +1050,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.3",
+            "date": "",
             "title": "[26-03-17] ShrinkU Temp File Fix",
             "description": "",
             "isPrerelease": false,
@@ -1014,13 +1067,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.1",
+            "date": "",
             "title": "[26-03-16] Error Fix Simple Heels",
             "description": "Error fix for Simple Heels Error Message",
             "isPrerelease": false,
@@ -1033,13 +1084,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.0",
+            "date": "",
             "title": "[26-03-15] Performance Fixes & Sync in combat Settings",
             "description": "",
             "isPrerelease": false,
@@ -1093,13 +1142,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.1078",
+            "date": "",
             "title": "[26-03-14] ",
             "description": "Changes since 1.1.11.1000",
             "isPrerelease": true,
@@ -1119,13 +1166,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.1000",
+            "date": "",
             "title": "[26-03-13] ",
             "description": "",
             "isPrerelease": true,
@@ -1165,13 +1210,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.295",
+            "date": "",
             "title": "[26-02-14] Added BypassEmote Plugin by Aspher0",
             "description": "",
             "isPrerelease": false,
@@ -1209,13 +1252,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.280",
+            "date": "",
             "title": "[26-02-06] ",
             "description": "",
             "isPrerelease": true,
@@ -1234,13 +1275,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.262",
+            "date": "",
             "title": "[26-02-01] ",
             "description": "",
             "isPrerelease": true,
@@ -1253,13 +1292,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.259",
+            "date": "",
             "title": "[26-01-31] ",
             "description": "",
             "isPrerelease": true,
@@ -1289,13 +1326,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.21",
+            "date": "",
             "title": "[26-01-24] Honorific Fix",
             "description": "There was an error with reapply Honorific titles after zone change, this schould hopefully be fixed now :).",
             "isPrerelease": false,
@@ -1314,13 +1349,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.0",
+            "date": "",
             "title": "[26-01-23] Sphene Mod Share",
             "description": "With this release, we’re introducing our new Mod Sharing feature.",
             "isPrerelease": false,
@@ -1368,13 +1401,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.35",
+            "date": "",
             "title": "[26-01-16] ",
             "description": "",
             "isPrerelease": true,
@@ -1393,13 +1424,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.24",
+            "date": "",
             "title": "[26-01-15] ",
             "description": "",
             "isPrerelease": true,
@@ -1412,13 +1441,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.22",
+            "date": "",
             "title": "[26-01-15] ",
             "description": "",
             "isPrerelease": true,
@@ -1438,13 +1465,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.13",
+            "date": "",
             "title": "[26-01-15] ",
             "description": "",
             "isPrerelease": true,
@@ -1458,13 +1483,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.6",
+            "date": "",
             "title": "[26-01-14]",
             "description": "",
             "isPrerelease": true,
@@ -1491,13 +1514,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.5",
+            "date": "",
             "title": "[26-01-14]",
             "description": "",
             "isPrerelease": true,
@@ -1516,13 +1537,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.4",
+            "date": "",
             "title": "[26-01-14]",
             "description": "",
             "isPrerelease": true,
@@ -1536,13 +1555,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.3",
+            "date": "",
             "title": "[26-01-06] Small Bug Fixes, ShrinkU Update",
             "description": "",
             "isPrerelease": false,
@@ -1568,13 +1585,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.0",
+            "date": "",
             "title": "[25-12-21] Moodles API Update",
             "description": "",
             "isPrerelease": false,
@@ -1587,13 +1602,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.9.0",
+            "date": "",
             "title": "[25-12-20] Brio v3 Update",
             "description": "",
             "isPrerelease": false,
@@ -1606,13 +1619,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.8.0",
+            "date": "",
             "title": "[25-12-19] 7.4 Update",
             "description": "",
             "isPrerelease": false,
@@ -1626,13 +1637,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.7.0",
+            "date": "",
             "title": "[25-11-28] Fixes in Mcdf file handling, update ShrinkU  to v.0.0.5",
             "description": "",
             "isPrerelease": false,
@@ -1652,13 +1661,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.6.0",
+            "date": "",
             "title": "[25-11-26] Backups, Conversions and Restores now Fully handled by ShrinkU",
             "description": "",
             "isPrerelease": false,
@@ -1693,13 +1700,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.5.0",
+            "date": "",
             "title": "[25-11-16] Theme Editor & Some Fixes",
             "description": "",
             "isPrerelease": false,
@@ -1731,13 +1736,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.4.0",
+            "date": "",
             "title": "[25-11-12] More Visibility Fixes, Reduce Information Logs",
             "description": "",
             "isPrerelease": false,
@@ -1750,13 +1753,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.3.0",
+            "date": "",
             "title": "[25-11-11] Visibility Check Fix",
             "description": "",
             "isPrerelease": false,
@@ -1769,13 +1770,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.2.0",
+            "date": "",
             "title": "[25-11-11] Patch 7.38 Update, Improvements & Fixes",
             "description": "",
             "isPrerelease": false,
@@ -1809,13 +1808,11 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.1.0",
+            "date": "",
             "title": "[25-11-09] ShrinkU, a new way to shrink your Textures and New Changelog Welcome Window",
             "description": "With this update, we are implementing our new *ShrinkU* plugin into the Sphene Client. With ShrinkU, you can now reduce the size of your Penumbra Mod textures even more reliably and also restore them using backups.",
             "isPrerelease": false,
@@ -1863,10 +1860,7 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
-            "banner": "",
-            "highlights": [],
-            "links": []
+            "author": "Sphene Team"
         }
     ]
 }
