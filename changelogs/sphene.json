@@ -1,6 +1,30 @@
 {
     "changelogs": [
         {
+            "version": "2.0.0.2",
+            "date": "2026-12-30",
+            "title": "Community Fixes",
+            "description": "",
+            "isPrerelease": false,
+            "changes": [
+                {
+                    "description": "Fixed",
+                    "sub": [
+                        {
+                            "subcategory": "Community",
+                            "items": [
+                                "Some more Fixes that led to errors showing Public profiles in client"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "structure_version": 3,
+            "banner": "repo/images/Sphene_Changelog.jpg",
+            "author": "Sphene Team",
+            "pinned": false
+        },
+        {
             "version": "2.0.0.1",
             "date": "2026-12-30",
             "title": "First Hotfix for 2.0.0.0",
