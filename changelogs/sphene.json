@@ -1,6 +1,49 @@
 {
     "changelogs": [
         {
+            "version": "2.0.0.1",
+            "date": "2026-12-30",
+            "title": "First Hotfix for 2.0.0.0",
+            "description": "Fixed the First few things that came up after v.2.0.0.0 Release",
+            "isPrerelease": false,
+            "changes": [
+                {
+                    "description": "Fixed",
+                    "sub": [
+                        {
+                            "subcategory": "Profiles",
+                            "items": [
+                                "Some public profiles were missing from the public list due to a bug.",
+                                "Long status messages that used to take up more than two lines won’t cover up the player name anymore.",
+                                "NSFW profiles now display correctly."
+                            ]
+                        },
+                        {
+                            "subcategory": "Nameplate",
+                            "items": [
+                                "After a cutscene, it was possible for the game to crash. That no longer happens."
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "description": "Improved",
+                    "sub": [
+                        {
+                            "subcategory": "Community People Search",
+                            "items": [
+                                "You can now easily toggle NSFW content on or off right from the People Tab. No need to dig through settings just to adjust your preferences, it’s all right there where you need it."
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "structure_version": 3,
+            "banner": "repo/images/Sphene_Changelog.jpg",
+            "author": "Sphene Team",
+            "pinned": false
+        },
+        {
             "version": "2.0.0.0",
             "date": "2026-12-30",
             "title": "Community and Supporter Perks",
