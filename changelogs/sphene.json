@@ -72,7 +72,7 @@
                             ]
                         },
                         {
-                            "subcategory": "Sync",
+                            "subcategory": "Sync: City Cyncshells",
                             "items": [
                                 "Joining a City Syncshell now automatically connects you to all the others in the network. No extra steps needed. just step in and you're all set."
                             ]
@@ -128,6 +128,13 @@
                             "subcategory": "Emotes, Mounts & Minions",
                             "items": [
                                 "We tightened up the checks for Emotes, Mounts & Minions so they’ll match up more reliably. While we were at it we also fixed the Minion sounds so they play like they used to."
+                            ]
+                        },
+                        {
+                            "subcategory": "Mod Sharing",
+                            "items": [
+                                "Mods now show their approximate size so you can check ahead of time if they’ll hit the 1 GB upload limit.",
+                                "We took another look at the mod-sharing area and gave it some polish to make it even nicer for you."
                             ]
                         }
                     ]
