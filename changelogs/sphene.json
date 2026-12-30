@@ -97,7 +97,7 @@
                         {
                             "subcategory": "Sync",
                             "items": [
-                                "Fixed City Syncshells so they get locked anymore.",
+                                "Fixed City Syncshells so they do not get locked anymore.",
                                 "Other players are now visible again after teleporting."
                             ]
                         }
@@ -145,7 +145,7 @@
                 }
             ],
             "structure_version": 3,
-            "banner": "repo/images/1.1.16.0.jpg",
+            "banner": "repo/images/Sphene_changelog.jpg",
             "author": "Sphene Team",
             "highlights": [
                 {
