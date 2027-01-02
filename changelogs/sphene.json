@@ -1,6 +1,37 @@
 {
     "changelogs": [
         {
+            "version": "2.0.0.3",
+            "date": "2026-12-31",
+            "title": "",
+            "description": "",
+            "isPrerelease": false,
+            "changes": [
+                {
+                    "description": "Fixed",
+                    "sub": [
+                        {
+                            "subcategory": "Connection",
+                            "items": [
+                                "Fixed a bug where players could connect without setting an alias. They’d appear online but couldn’t sync up with others in the game."
+                            ]
+                        },
+                        {
+                            "subcategory": "Community",
+                            "items": [
+                                "Public images from the Community Feed now display in full resolution. There was a bug where they wouldn’t show up if you weren’t paired with the user.",
+                                "The Community Feed now refreshes automatically every 60 seconds, and the header shows when it was last updated.",
+                                "Blog view counts now update reliably."
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "structure_version": 3,
+            "banner": "repo/images/Sphene_Changelog.jpg",
+            "author": "Sphene Team"
+        },
+        {
             "version": "2.0.0.2",
             "date": "2026-12-30",
             "title": "Community Fixes",
@@ -21,8 +52,7 @@
             ],
             "structure_version": 3,
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "author": "Sphene Team",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "2.0.0.1",
@@ -64,8 +94,7 @@
             ],
             "structure_version": 3,
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "author": "Sphene Team",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "2.0.0.0",
@@ -248,8 +277,7 @@
                     "label": "Sphene Discord",
                     "url": "https://discord.gg/sphene"
                 }
-            ],
-            "pinned": false
+            ]
         },
         {
             "version": "1.1.16.0",
@@ -306,6 +334,7 @@
                 }
             ],
             "structure_version": 3,
+            "banner": "repo/images/Sphene_Changelog.jpg",
             "author": "Sphene Team",
             "highlights": [
                 {
@@ -328,9 +357,7 @@
                     "title": "Hub Redesign",
                     "text": "News, Community and Friends pages with a modern social look."
                 }
-            ],
-            "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            ]
         },
         {
             "version": "1.1.15.6",
@@ -352,9 +379,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.4",
@@ -383,9 +409,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.1",
@@ -407,9 +432,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.15.0",
@@ -486,9 +510,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.5",
@@ -539,9 +562,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.4",
@@ -563,9 +585,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.3",
@@ -587,9 +608,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.2",
@@ -617,9 +637,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.1",
@@ -641,9 +660,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.14.0",
@@ -698,9 +716,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.131",
@@ -733,9 +750,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.122",
@@ -784,9 +800,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.1",
@@ -830,9 +845,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.13.0",
@@ -917,9 +931,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.275",
@@ -978,9 +991,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.221",
@@ -1005,9 +1017,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.201",
@@ -1034,9 +1045,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.177",
@@ -1069,9 +1079,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.138",
@@ -1099,9 +1108,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.119",
@@ -1124,9 +1132,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.71",
@@ -1149,9 +1156,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.45",
@@ -1168,9 +1174,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.3",
@@ -1187,9 +1192,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.1",
@@ -1206,9 +1210,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.12.0",
@@ -1266,9 +1269,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.1078",
@@ -1292,9 +1294,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.1000",
@@ -1338,9 +1339,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.295",
@@ -1382,9 +1382,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.280",
@@ -1407,9 +1406,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.262",
@@ -1426,9 +1424,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.259",
@@ -1462,9 +1459,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.21",
@@ -1487,9 +1483,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.11.0",
@@ -1541,9 +1536,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.35",
@@ -1566,9 +1560,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.24",
@@ -1585,9 +1578,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.22",
@@ -1611,9 +1603,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.13",
@@ -1631,9 +1622,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.6",
@@ -1664,9 +1654,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.5",
@@ -1689,9 +1678,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.4",
@@ -1709,9 +1697,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.3",
@@ -1741,9 +1728,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.10.0",
@@ -1760,9 +1746,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.9.0",
@@ -1779,9 +1764,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.8.0",
@@ -1799,9 +1783,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.7.0",
@@ -1825,9 +1808,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.6.0",
@@ -1866,9 +1848,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.5.0",
@@ -1904,9 +1885,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.4.0",
@@ -1923,9 +1903,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.3.0",
@@ -1942,9 +1921,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.2.0",
@@ -1982,9 +1960,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         },
         {
             "version": "1.1.1.0",
@@ -2036,9 +2013,8 @@
                 }
             ],
             "structure_version": 3,
-            "author": "Sphene Team",
             "banner": "repo/images/Sphene_Changelog.jpg",
-            "pinned": false
+            "author": "Sphene Team"
         }
     ]
 }
